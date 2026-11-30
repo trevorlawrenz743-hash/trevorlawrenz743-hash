@@ -13,7 +13,7 @@ E-Commerce Revenue & Customer Intelligence
 - Implemented independent SQL validation queries.
 Technologies: Python · SQL · PostgreSQL · Pandas
 
-
+![ATLAS](https://github.com/trevorlawrenz743-hash/trevorlawrenz743-hash/blob/main/ATLAS%20AI%20Receptionist%20System-1.png?raw=true)
 ATLAS — AI-Powered Receptionist
 - Developed an AI-powered customer intake application.
 - Integrated intelligent classification and rule-based emergency prioritization.
