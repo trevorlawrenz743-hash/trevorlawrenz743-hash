@@ -1,5 +1,5 @@
 ## Hi there 👋
-![Technical Portfolio](portfolio-cover.png)
+![Technical Portfolio](Trevor Lawrenz_Data & AI Portfolio.png)
 <!--
 **trevorlawrenz743-hash/trevorlawrenz743-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
