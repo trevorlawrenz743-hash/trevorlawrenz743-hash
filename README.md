@@ -6,7 +6,7 @@
 
 Computer Science student at Western Governors University with hands-on experience in data analytics, relational databases, backend development, and applied artificial intelligence. Passionate about solving real-world business problems through technology and data-driven decision-making.
 Here are some ideas to get you started: 
-
+![e-commerce](https://github.com/trevorlawrenz743-hash/trevorlawrenz743-hash/blob/main/E-Commerce%20Revenue%20Intelligence%20Dashboard%20Collage.png?raw=true)
 E-Commerce Revenue & Customer Intelligence
 - Analyzed 99,441 e-commerce orders across four relational datasets.
 - Developed financial, customer, and operational KPIs.
