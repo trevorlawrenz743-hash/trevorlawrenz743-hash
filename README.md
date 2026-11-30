@@ -14,12 +14,12 @@ E-Commerce Revenue & Customer Intelligence
 Technologies: Python · SQL · PostgreSQL · Pandas
 
 ![ATLAS](https://github.com/trevorlawrenz743-hash/trevorlawrenz743-hash/blob/main/ATLAS%20AI%20Receptionist%20System-1.png?raw=true)
-ATLAS — AI-Powered Receptionist
+ATLAS — AI-Powered Receptionist - https://github.com/trevorlawrenz743-hash/Atlas_Agent_AI
 - Developed an AI-powered customer intake application.
 - Integrated intelligent classification and rule-based emergency prioritization.
 - Integrated Twilio's Voice API and successfully deployed on Render.
 Technologies: Python · Flask · OpenAI · Twilio · Render · SQLAlchemy
-go to repository - https://github.com/trevorlawrenz743-hash/Atlas_Agent_AI
+
 **Technical Skills**
 Python
 SQL
