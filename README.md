@@ -19,7 +19,7 @@ ATLAS — AI-Powered Receptionist
 - Integrated intelligent classification and rule-based emergency prioritization.
 - Integrated Twilio's Voice API and successfully deployed on Render.
 Technologies: Python · Flask · OpenAI · Twilio · Render · SQLAlchemy
-
+go to repository - https://github.com/trevorlawrenz743-hash/Atlas_Agent_AI
 **Technical Skills**
 Python
 SQL
