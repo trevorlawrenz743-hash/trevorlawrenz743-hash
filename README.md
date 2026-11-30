@@ -33,16 +33,15 @@ Git
 OpenAI API
 
 **Education**
+
 Western Governors University
-
 Bachelor of Science — Computer Science Expected graduation: 2028
+
 Santa Monica College
-
 Associate of Arts — Psychology
-
 Associate of Arts — Liberal Arts, Social & Behavioral Sciences
 Dean's List · 2024
 
 **Connect With Me**
- LinkedIn
+ LinkedIn profile : https://www.linkedin.com/in/trevor-lawrenz-06232a22b/
 
