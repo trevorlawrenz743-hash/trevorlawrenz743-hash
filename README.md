@@ -34,11 +34,13 @@ OpenAI API
 
 **Education**
 
-Western Governors University
+Western Governors University :
 Bachelor of Science — Computer Science Expected graduation: 2028
 
-Santa Monica College
-Associate of Arts — Psychology
+Santa Monica College :
+
+Associate of Arts — Psychology  Dean's List · 2024
+
 Associate of Arts — Liberal Arts, Social & Behavioral Sciences
 Dean's List · 2024
 
