@@ -8,7 +8,7 @@ Computer Science student at Western Governors University with hands-on experienc
 Here are some ideas to get you started: 
 
 ![e-commerce](https://github.com/trevorlawrenz743-hash/trevorlawrenz743-hash/blob/main/E-Commerce%20Analytics%20Dashboard%20Banner.png?raw=true)
-E-Commerce Revenue & Customer Intelligence - In Progress
+E-Commerce Revenue & Customer Intelligence - https://github.com/trevorlawrenz743-hash/E-commerce_Data_Analysis-
 - Analyzed 99,441 e-commerce orders across four relational datasets.
 - Developed financial, customer, and operational KPIs.
 - Implemented independent SQL validation queries.
